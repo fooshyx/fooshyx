@@ -139,3 +139,35 @@ h3 {
     text-align: center;
     font-size: 18px;
 }
+
+/* Portfolio styles */
+.portfolio-container {
+    width: 25%;
+    min-width: 200px; /* Prevent it from getting too small on mobile */
+    margin-top: 20px;
+}
+
+.portfolio-container a {
+    text-decoration: none;
+    color: #fff;
+    display: block;
+}
+
+.portfolio-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid transparent;
+    transition: opacity 0.3s ease;
+}
+
+.portfolio-container a:hover .portfolio-image {
+    opacity: 0.8;
+}
+
+.portfolio-title {
+    font-family: 'Roboto Slab', serif;
+    font-size: 1.2em;
+    margin-top: 10px;
+    text-align: left;
+}
